@@ -1,5 +1,10 @@
 # alfred-chrono [![Node.js CI](https://github.com/Grynn/alfred-chrono/actions/workflows/node.js.yml/badge.svg?branch=main)](https://github.com/Grynn/alfred-chrono/actions/workflows/node.js.yml)
 
+> [!NOTE]
+> Vishal's canonical development copy is now
+> `Grynn/alfred-scripts/workflows/chrono`. This public repository remains
+> available for its existing users, releases, and history.
+
 > Alfred Workflow to parse human dates into multiple formats including Roam Research, JSON, Unix Timestamp
 
 ## Install
